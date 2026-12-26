@@ -115,6 +115,14 @@ public class StringBuilderExtensionTests
         Assert.AreEqual(input, builder.ReplaceLineEndings("xyz").ToString());
     }
 
+    [TestMethod]
+    public void ReplaceLineEndingsTest6()
+    {
+        const string input = "\n";
+        var builder = new StringBuilder(input);
+
+        Assert.AreEqual("xyz", builder.ReplaceLineEndings("xyz").ToString());
+    }
 
     [TestMethod]
     public void ReplaceWhiteSpaceWithTest1()
